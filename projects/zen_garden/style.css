@@ -7,22 +7,39 @@
 */
 
 
-.submenu {
+.ul {
     display: none;
+    list-style:none;
 }
 
 .menu-item:hover .submenu,
 .menu-item:focus-within .submenu {
     display: block;
 }
-
-*{
+.page-wrapper {
+  width: 780px; /* Classic fixed width */
+  margin: 20px auto;
+  background-color: #ffffff;
+  border: 2px solid #000000;
+}
+main{
 	font-family: Courier, monospace;
-	background-color: yellow;
+	background-color: #c0c0c0;
 }
 p {
-	background-color:purple;
+	background-color:purpile;
 	}
-a{
+#utility-nav ul {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-evenly;
+}
+ul {
+	list-style: none;
+
+}
+a {
 	display: inline-block;
-	transition:
+font-family: Courier, monospace;
+padding: 5px 5px;
+}
