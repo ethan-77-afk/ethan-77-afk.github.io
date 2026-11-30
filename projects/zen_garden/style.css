@@ -2,7 +2,7 @@
   ITD110 Zen Garden Project
   Your namea: Ethan Kier
   Your design concept (one sentence):
-  I'm going to make the site as ugly as possible in the most fancy way.
+  I'm going to make the site look like its from 1998.
   All of your CSS goes in this file.
 */
 
@@ -16,19 +16,16 @@
 .menu-item:focus-within .submenu {
     display: block;
 }
-.page-wrapper {
-  width: 780px; /* Classic fixed width */
-  margin: 20px auto;
-  background-color: #ffffff;
-  border: 2px solid #000000;
-}
+
 main{
 	font-family: Courier, monospace;
-	background-color: #c0c0c0;
 }
-p {
-	background-color:purpile;
-	}
+body {
+	background-color: #c0c0c0;
+	background-image: url("../../images/website_background.webp");
+	background-repeat: repeat;
+}
+
 #utility-nav ul {
 	display: flex;
 	flex-direction: row;
@@ -42,4 +39,9 @@ a {
 	display: inline-block;
 font-family: Courier, monospace;
 padding: 5px 5px;
+}
+.quick-links-list {
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr;
+	padding: 2px;
 }
