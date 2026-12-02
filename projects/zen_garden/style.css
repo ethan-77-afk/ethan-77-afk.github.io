@@ -46,7 +46,14 @@ padding: 5px 5px;
 .quick-link-list {
 	display: grid;
 	grid-template-columns: 1fr 1fr 1fr;
-	padding: 2px;
+}
+.quick-link-list li{
+	gap: 20px;
+	padding: 10px;
 	height: 10vh;
 	width: 10vh;
+}
+.quick-link-list img{
+	height: 10vh;
+	width: 20vh;
 }
