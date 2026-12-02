@@ -26,10 +26,13 @@ body {
 	background-repeat: repeat;
 }
 
-#utility-nav ul {
+#utility-nav {
 	display: flex;
 	flex-direction: row;
 	justify-content: space-evenly;
+	padding: 2px;
+	border: 1px solid black;
+	margin: 5;
 }
 ul {
 	list-style: none;
@@ -40,8 +43,10 @@ a {
 font-family: Courier, monospace;
 padding: 5px 5px;
 }
-.quick-links-list {
+.quick-link-list {
 	display: grid;
 	grid-template-columns: 1fr 1fr 1fr;
 	padding: 2px;
+	height: 10vh;
+	width: 10vh;
 }
