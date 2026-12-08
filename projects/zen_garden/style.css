@@ -6,54 +6,30 @@
   All of your CSS goes in this file.
 */
 
+/* this project has driven me absolutely insane */
 
-.ul {
-    display: none;
-    list-style:none;
-}
+/* basic page stuff */
 
-.menu-item:hover .submenu,
-.menu-item:focus-within .submenu {
-    display: block;
-}
-
-main{
-	font-family: Courier, monospace;
+* { box-sizing:border-box;
 }
 body {
 	background-color: #c0c0c0;
-	background-image: url("../../images/website_background.webp");
-	background-repeat: repeat;
+	color: #000000;
+	font-family: "Courier New", monospace;
+	line-height: 1.5;
 }
-
-#utility-nav {
-	display: flex;
-	flex-direction: row;
-	justify-content: space-evenly;
-	padding: 2px;
-	border: 1px solid black;
-	margin: 5;
-}
-ul {
-	list-style: none;
-
-}
-a {
-	display: inline-block;
-font-family: Courier, monospace;
-padding: 5px 5px;
-}
-.quick-link-list {
-	display: grid;
-	grid-template-columns: 1fr 1fr 1fr;
-}
-.quick-link-list li{
-	gap: 20px;
+#disclaimer {
+	background-color: yellow;
+	color: black;
+	border: 1px solid blue;
 	padding: 10px;
-	height: 10vh;
-	width: 10vh;
+	}
+/* anchors */
+	a {
+		color: navy;
+		padding: 5px;
+		}
+a:focus {
+	outline 3px solid orange;
 }
-.quick-link-list img{
-	height: 10vh;
-	width: 20vh;
-}
+
