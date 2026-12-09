@@ -16,7 +16,6 @@ body {
 	background-color: #c0c0c0;
 	color: #000000;
 	font-family: "Courier New", monospace;
-	line-height: 1.5;
 }
 #disclaimer {
 	background-color: yellow;
@@ -32,4 +31,46 @@ body {
 a:focus {
 	outline 3px solid orange;
 }
+/* header and big stuff */
+#site-header {
+	background-color: navy;
+	color: white;
+}
+#utility-nav ul {
+	display:flex;
+	justify-content: space-evenly;
+	flex-wrap: wrap; /* YES I GOOGLED THIS, i coudnt figure this out */
+	background-color: silver;
+	padding: 10px;
+}
+#branding {
+	text-align: center;
+	padding: 15px;
+}
+#branding img {
+	max-width: 100%;
+	height: auto;
+}
+/* NAV TIME, i already got flex out of the way so I can have fun with this part */
+.menu a {
+	color: white;
+}
+.menu item{
+	position: relative; /* had to google this */
+}
+.submenu {
+	display: none;
+	position: absolute;
+	background-color: silver;
+	padding: 10px;
+}
+/* this thing is still ugly but idk how to fix it */
+.submenu a {
+	color: navy;
+}
+.menu-item:hover .submenu,
+.menu-item:focus-within .submenu {
+	display: block;
+}
+/* i concede to having assistance from a more experienced peer on this part but i get it now */
 
