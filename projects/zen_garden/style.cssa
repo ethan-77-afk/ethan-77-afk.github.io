@@ -67,11 +67,16 @@ a:focus {
 	position: relative; /* had to google this */
 }
 .submenu {
-	display: none;
-	position: absolute;
-	background-color: silver;
-	padding: 10px;
-	list-style: none;
+	.submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: silver;
+    padding: 10px;
+    list-style: none;
+    min-width: 220px;
+}
 }
 /* this thing is still ugly but idk how to fix it */
 .submenu a {
