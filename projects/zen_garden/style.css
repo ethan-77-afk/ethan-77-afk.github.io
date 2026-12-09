@@ -73,7 +73,7 @@ a:focus {
 	display: block;
 }
 /* i concede to having assistance from a more experienced peer on this part but i get it now */
-
+/* hero section */
 #main {
 	width 95vw;
 	margin: auto;
@@ -123,4 +123,42 @@ a:focus {
 	padding: 10px;
 	border: 1px solid white;
 }
-
+/* secondary header, problably will add cards as well */
+h2 {
+	background-color: navy;
+	color: yellow;
+	padding: 10px;
+	font-family: Arial, sans-serif;
+}
+/* cards */
+.card-list {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 10px;
+}
+.card {
+	background-color: white;
+	border: 2px solid navy;
+	padding: 10px;
+}
+.card img {
+	width: 100%
+	height: 150px;
+	object-fit: cover; /* learned from google */
+}
+#news .card h3 a{
+	color: navy; /* this should make verything else navy blue */
+}
+.date {
+	color: #444444;
+}
+.event {
+	background-color: white;
+	border: 2px solid navy;
+	margin: 10px;
+	padding: 10px;
+}
+.event-list { list-style: none;
+	padding: 0;
+}
+/* only part left is the quick links, which ive already styled I just have to redo it so it shouldnt take long */
