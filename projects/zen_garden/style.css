@@ -162,3 +162,72 @@ h2 {
 	padding: 0;
 }
 /* only part left is the quick links, which ive already styled I just have to redo it so it shouldnt take long */
+.quick-link-list li {
+	background-color: white;
+	border: 2px solid navy;
+	padding: 10px;
+	text-align: center;
+}
+.quick-link-list img {
+      	width: 40px;
+	height: 40px;
+}
+#site-footer {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 15px;
+	background-color: navy;
+	color: white;
+	padding: 20px;
+}
+#site-footer a {
+	color: yellow;
+}
+#district-contact img {
+	max-width: 150px;
+}
+#footer-nav,
+#legal {
+	grid-column: 1 / -1;
+	}
+#footer-nav ul {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	list-style: none;
+}
+/* making it look presentable on phone */
+@media (max-width: 700px) {
+	#main {
+		grid-template-columns: 1fr;
+		grid-template-areas:
+		"hero"
+		"news"
+		"events"
+		"quick";
+	}
+	#hero {
+		flex-direction: column;
+	}
+	.hero-image {
+		width: 100%;
+	}
+	.card-list {
+		grid-template-columns: 1fr;
+	}
+	.quick-link-list {
+		grid-template-columns: 1fr 1fr;
+	}
+	.menu {
+		flex-direction: column;
+	}
+	/* fixing dropdown menu */
+	.submenu {
+		display: block;
+		position: static;
+	}
+	#site-footer {
+		grid-template-columns: 1fr;
+	}
+}
+/* i did get some help with this but I fully understand all the code and can explain it */
