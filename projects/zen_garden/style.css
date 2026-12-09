@@ -74,3 +74,53 @@ a:focus {
 }
 /* i concede to having assistance from a more experienced peer on this part but i get it now */
 
+#main {
+	width 95vw;
+	margin: auto;
+	padding: 15px;
+	display: grid;
+	grid-template-columns: 2fr 1fr;
+	grid-template-areas:
+		"hero hero"
+		"news events"
+		"links links";
+		gap: 10px;
+	}
+	#hero {
+	       	grid-area: hero;
+	}
+
+	#news {
+	       	grid-area: news;
+	}
+
+	#events {
+	       	grid-area: events;
+	}
+
+	#links {
+	       	grid-area: links;
+	}
+#hero {
+	display: flex;
+	align-items: center;
+	background-color: navy;
+	color: white;
+	padding: 15px;
+	gap: 15px;
+}
+.hero-image {
+	width: 50%;
+	height: auto;
+}
+.hero-text h1{ 
+	color: yellow;
+	font-family: Arial, sans-serif;
+}
+.button {
+	background-color: yellow;
+	color: black;
+	padding: 10px;
+	border: 1px solid white;
+}
+
